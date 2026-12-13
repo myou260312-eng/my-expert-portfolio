@@ -121,7 +121,7 @@ As the founder and leader of **Vane Enterprise LLC**, I drive innovation through
 This framework is architected and maintained by a verified Top-30 Global AI Engineer:
 AlphaNova Competition: Global Rank **28 & Individual Rank 57/873**
 
-* **Verified Scientific Contributions:** 2 Enterprise applications submitted through [DOI 10.5281/zenodo.22287925](https://zenodo.org/records/22287925) (EUROPEAN F&T Project framework).
+* **Verified Scientific Contributions:** 2 Enterprise applications submitted through [DOI 10.5281](https://zenodo.org/records/22287925) (EUROPEAN F&T Project framework).
 
 **⭐ If you're interested in deterministic AI, hallucination prevention, or enterprise solutions, let's connect!**
 
@@ -133,7 +133,7 @@ AlphaNova Competition: Global Rank **28 & Individual Rank 57/873**
 
 - 📧 **Business Inquiries:** Contact via [Vane Enterprise Portal](https://vane-enterprise.github.io)
 - 💬 **Social Media:** [@harigov63 on X](https://x.com/@harigov63)
-- 📺 **Content & Updates:** [YouTube Channel](https://www.youtube.com/@vane-enterprise-llc)
+- 📺 **Content & Updates:** [YouTube Channel](https://www.youtube.com/@harigov63)
 - 🤝 **Professional:** [GitHub Discussions](https://github.com/myou260312-eng)
 
 ---
